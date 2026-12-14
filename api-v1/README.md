@@ -22,3 +22,4 @@ invalid credentials return `401 Unauthorized`.
 | [Create Organization Webhook](organizations/create-organization-webhook.md) | `POST` | `/organizations/webhooks/` | Create a webhook subscription for the authenticated organization |
 | [Delete Organization Webhook](organizations/delete-organization-webhook.md) | `DELETE` | `/organizations/webhooks/{webhookId}` | Soft-delete an organization webhook subscription |
 | [Update Organization Webhook](organizations/update-organization-webhook.md) | `PUT` | `/organizations/webhooks/{webhookId}` | Replace an organization webhook subscription's configuration |
+| [List Appointment Consultants](appointments/list-appointment-consultants.md) | `GET` | `/appointments/consultants` | List the professionals assigned to the organization as appointment consultants, with their speciality |
